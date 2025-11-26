@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91f462fe362a5b144bce2f0c1c77705d, type: 3}
+  m_Name: Heal
+  m_EditorClassIdentifier: 
+  spellName: 3
+  spellType: 1
+  ColliderType: 3
+  Lifetime: 2
+  Speed: 0
+  Damage: 20
+  timeToCast: 1.5
+  movementSpeedFactor: 0.5
+  SpellLength: 1.5
+  SpellRadius: 0
+  sizeMultiplier: 1
+  ExplosionRadius: 0
+  ExplosionDamage: 0
+  HomingStrength: 0
+  DetectionRadius: 0
+  SlowFactor: 0
+  SlowDuration: 0
+  BuffFactor: 1
+  SpeedFactor: 1
+  DelayBeforeImpact: 0
+  MaxRange: 0
+  AudioLeadTime: 0
+  AoeIndicatorPrefab: {fileID: 0}
+  ProjectileExplosionParticleSystem: {fileID: 0}
+  startAudioClip: {fileID: 8300000, guid: c48a972d3d024c2408a3331750786a29, type: 3}
+  collideAudioClip: {fileID: 0}
+  spellIcon: {fileID: 21300000, guid: 411f88b287eb8504aa08edb04c1443c6, type: 3}
+  displayName: Heal
